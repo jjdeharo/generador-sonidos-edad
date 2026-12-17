@@ -1,6 +1,6 @@
 {
   "name": "generador-sonidos-edad",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Tonos agudos para explorar cómo cambia la audición con la edad",
   "license": "AGPL-3.0-or-later",

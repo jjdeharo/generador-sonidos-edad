@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.0.1 · 2026-12-17
+
+- El nombre del autor en el pie lleva a IES Bilateria.
+
 ## 1.0.0 · 2026-10-29
 
 Primera versión en GitHub. Antes estaba en
